@@ -97,3 +97,5 @@ def create_app(test_config=None):
         return jsonify(student_id=student, course_id=course_id), 201
 
     return app
+
+def hatali_test_fonksiyonu(: pass
